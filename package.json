@@ -98,7 +98,27 @@
   },
   "overrides": {
     "c8": {
-      "test-exclude": "7.0.1"
+      "test-exclude": {
+        ".": "7.0.1",
+        "glob": "14.0.6",
+        "minimatch": "11.0.10"
+      }
+    },
+    "@typescript-eslint/typescript-estree@7.18.0": {
+      "minimatch": "11.0.10"
+    },
+    "file-entry-cache@6.0.1": {
+      "flat-cache": "4.0.1"
+    },
+    "glob@14.0.6": {
+      "minimatch": "11.0.10"
+    },
+    "mocha": {
+      "glob": "14.0.6",
+      "minimatch": "11.0.10"
+    },
+    "typedoc": {
+      "minimatch": "6.2.3"
     }
   }
 }
